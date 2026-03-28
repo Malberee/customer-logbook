@@ -8,7 +8,7 @@ import { customers } from '@entities/customer'
 
 import { DashedButton } from '@shared/ui'
 
-import { Customer } from './customer'
+import { Customer } from './components'
 
 export const Customers = observer(() => {
   const [modalIsOpen, setModalIsOpen] = useState(false)
