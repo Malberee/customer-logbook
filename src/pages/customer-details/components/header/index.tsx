@@ -1,12 +1,15 @@
 import { Phone, User } from 'lucide-react'
+import { FC } from 'react'
 
-import { useCustomer } from '@pages/customer-details'
+import { Customer } from '@entities/customer'
 
 import { Actions } from './actions'
 
-export const Header = () => {
-  const { name, tel } = useCustomer()
+interface HeaderProps extends Pick<Customer, 'name' | 'tel'> {
+  customerId: Customer['id']
+}
 
+export const Header: FC<HeaderProps> = ({ name, tel, customerId }) => {
   return (
     <div className="mb-4 border-b border-accent pb-4">
       <div className="flex items-center justify-between">
@@ -14,7 +17,7 @@ export const Header = () => {
           <User size={24} />
           {name}
         </h1>
-        <Actions />
+        <Actions customerId={customerId} />
       </div>
       {tel ? (
         <a

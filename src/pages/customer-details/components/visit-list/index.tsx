@@ -1,20 +1,29 @@
-import { Plus } from 'lucide-react'
-import { useState } from 'react'
-import { useTranslation } from 'react-i18next'
+import { Plus } from 'lucide-react';
+import { FC, useState } from 'react';
+import { useTranslation } from 'react-i18next';
 
-import { useCustomer } from '@pages/customer-details'
 
-import { VisitCreateEdit } from '@features/visit-create-edit'
 
-import { customers } from '@entities/customer'
+import { VisitCreateEdit } from '@features/visit-create-edit';
 
-import { Accordion, Button, DeleteAlert } from '@shared/ui'
 
-import { Visit } from './visit'
 
-export const VisitList = () => {
-  const { visits, id } = useCustomer()
+import { Customer, customers } from '@entities/customer';
 
+
+
+import { Accordion, Button, DeleteAlert } from '@shared/ui';
+
+
+
+import { Visit } from './visit';
+
+
+interface VisitListProps extends Pick<Customer, 'visits'> {
+  customerId: Customer['id']
+}
+
+export const VisitList: FC<VisitListProps> = ({ visits, customerId }) => {
   const [currentVisit, setCurrentVisit] = useState('')
   const [modalType, setModalType] = useState<'dialog' | 'create-edit' | ''>('')
 
@@ -62,7 +71,7 @@ export const VisitList = () => {
         show={modalType === 'dialog'}
         onClose={closeModal}
         onAction={() => {
-          customers.deleteVisit(id, currentVisit)
+          customers.deleteVisit(customerId, currentVisit)
           closeModal()
         }}
         title={t('Are you sure?')}
@@ -70,7 +79,7 @@ export const VisitList = () => {
       />
 
       <VisitCreateEdit
-        customerId={id}
+        customerId={customerId}
         visitForEdit={currentVisit}
         isOpen={modalType === 'create-edit'}
         onClose={closeModal}

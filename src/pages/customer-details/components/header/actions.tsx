@@ -1,13 +1,11 @@
 import { useNavigate } from '@tanstack/react-router'
 import { Edit, MoreVertical, Trash } from 'lucide-react'
-import { useState } from 'react'
+import { FC, useState } from 'react'
 import { useTranslation } from 'react-i18next'
-
-import { useCustomer } from '@pages/customer-details'
 
 import { CustomerCreateEdit } from '@features/customer-create-edit'
 
-import { customers } from '@entities/customer'
+import { Customer, customers } from '@entities/customer'
 
 import {
   Button,
@@ -19,8 +17,11 @@ import {
   DropdownMenuTrigger,
 } from '@shared/ui'
 
-export const Actions = () => {
-  const { id } = useCustomer()
+interface ActionProps {
+  customerId: Customer['id']
+}
+
+export const Actions: FC<ActionProps> = ({ customerId }) => {
   const navigate = useNavigate()
   const { t } = useTranslation()
 
@@ -63,7 +64,7 @@ export const Actions = () => {
         show={showDialog}
         onClose={() => setShowDialog(false)}
         onAction={() => {
-          customers.deleteCustomer(id)
+          customers.deleteCustomer(customerId)
           navigate({ to: '/' })
         }}
       />
@@ -71,7 +72,7 @@ export const Actions = () => {
       <CustomerCreateEdit
         isOpen={modalIsOpen}
         onClose={() => setModalIsOpen(false)}
-        customerForEdit={id}
+        customerForEdit={customerId}
       />
     </>
   )
