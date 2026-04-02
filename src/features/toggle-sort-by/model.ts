@@ -1,4 +1,4 @@
-import { customers } from '@entities/customer'
+import { customers } from '@store'
 
 export const useToggleSortBy = () => {
   const sortBy = customers.sortBy

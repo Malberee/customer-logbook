@@ -1,11 +1,10 @@
+import { Customer, customers } from '@store'
 import { useNavigate } from '@tanstack/react-router'
 import { Edit, MoreVertical, Trash } from 'lucide-react'
 import { FC, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
 import { CustomerCreateEdit } from '@features/customer-create-edit'
-
-import { Customer, customers } from '@entities/customer'
 
 import {
   Button,

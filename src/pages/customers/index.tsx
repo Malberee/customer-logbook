@@ -1,10 +1,9 @@
+import { customers } from '@store'
 import { observer } from 'mobx-react-lite'
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
 import { CustomerCreateEdit } from '@features/customer-create-edit'
-
-import { customers } from '@entities/customer'
 
 import { DashedButton } from '@shared/ui'
 

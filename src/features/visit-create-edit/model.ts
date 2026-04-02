@@ -1,7 +1,6 @@
+import { customers } from '@store'
 import omit from 'lodash.omit'
 import { SubmitHandler } from 'react-hook-form'
-
-import { customers } from '@entities/customer'
 
 export type VisitForm = {
   date: Date

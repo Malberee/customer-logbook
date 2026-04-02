@@ -1,9 +1,8 @@
 import { CircleX, Search } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
+import { customers } from '@store'
 import { useDebounce } from 'use-debounce'
-
-import { customers } from '@entities/customer'
 
 import { Input } from '@shared/ui'
 

@@ -1,23 +1,13 @@
-import { Plus } from 'lucide-react';
-import { FC, useState } from 'react';
-import { useTranslation } from 'react-i18next';
+import { Customer, customers } from '@store'
+import { Plus } from 'lucide-react'
+import { FC, useState } from 'react'
+import { useTranslation } from 'react-i18next'
 
+import { VisitCreateEdit } from '@features/visit-create-edit'
 
+import { Accordion, Button, DeleteAlert } from '@shared/ui'
 
-import { VisitCreateEdit } from '@features/visit-create-edit';
-
-
-
-import { Customer, customers } from '@entities/customer';
-
-
-
-import { Accordion, Button, DeleteAlert } from '@shared/ui';
-
-
-
-import { Visit } from './visit';
-
+import { Visit } from './visit'
 
 interface VisitListProps extends Pick<Customer, 'visits'> {
   customerId: Customer['id']

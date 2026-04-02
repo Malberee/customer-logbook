@@ -1,7 +1,6 @@
+import { Customer } from '@store'
 import { Phone, User } from 'lucide-react'
 import { FC } from 'react'
-
-import { Customer } from '@entities/customer'
 
 import { Actions } from './actions'
 

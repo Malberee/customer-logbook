@@ -3,8 +3,7 @@ import { nanoid } from 'nanoid'
 import type { FC } from 'react'
 import type { SubmitHandler } from 'react-hook-form'
 import { useTranslation } from 'react-i18next'
-
-import { customers } from '@entities/customer'
+import { customers } from '@store'
 
 import {
   Dialog,

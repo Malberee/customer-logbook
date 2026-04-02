@@ -1,7 +1,6 @@
+import { customers } from '@store'
 import { useParams } from '@tanstack/react-router'
 import { observer } from 'mobx-react-lite'
-
-import { customers } from '@entities/customer'
 
 import { Header, VisitList } from './components'
 

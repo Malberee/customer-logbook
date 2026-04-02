@@ -1,8 +1,7 @@
+import { type Customer as CustomerType } from '@store'
 import { Link } from '@tanstack/react-router'
 import { format } from 'date-fns'
 import { type FC } from 'react'
-
-import { type Customer as CustomerType } from '@entities/customer'
 
 export const Customer: FC<CustomerType> = ({ name, tel, visits, id }) => {
   const lastVisitDate = visits.length
@@ -21,9 +20,7 @@ export const Customer: FC<CustomerType> = ({ name, tel, visits, id }) => {
           <p className="text-lg">{name}</p>
           <p className="text-neutral-500">{tel}</p>
         </div>
-        {lastVisitDate ? (
-          <p>{format(lastVisitDate, 'dd.MM.yyyy')}</p>
-        ) : null}
+        {lastVisitDate ? <p>{format(lastVisitDate, 'dd.MM.yyyy')}</p> : null}
       </Link>
     </li>
   )

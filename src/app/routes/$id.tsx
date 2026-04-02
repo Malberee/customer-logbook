@@ -1,8 +1,7 @@
+import { customers } from '@store'
 import { createFileRoute, notFound } from '@tanstack/react-router'
 
 import { CustomerDetails } from '@pages/customer-details'
-
-import { customers } from '@entities/customer'
 
 export const Route = createFileRoute('/$id')({
   loader: ({ params: { id } }) => {

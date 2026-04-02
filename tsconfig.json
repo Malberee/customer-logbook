@@ -11,7 +11,7 @@
       "@pages/*": ["./pages/*"],
       "@widgets/*": ["./widgets/*"],
       "@features/*": ["./features/*"],
-      "@entities/*": ["./entities/*"],
+      "@store/*": ["./store/*"],
       "@shared/*": ["./shared/*"]
     }
   }
