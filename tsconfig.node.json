@@ -11,7 +11,8 @@
       "@store": ["./store"],
       "@shared/*": ["./shared/*"],
       "@components": ["./components"],
-      "@utils": ["./utils"]
+      "@utils": ["./utils"],
+      "@constants": ["./constants"]
     },
 
     "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.node.tsbuildinfo",

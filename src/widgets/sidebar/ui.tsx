@@ -1,4 +1,5 @@
 import { Button, Sheet, SheetContent, SheetTrigger } from '@components'
+import { basePath } from '@constants'
 import { Link, useLocation } from '@tanstack/react-router'
 import { BookUser, ChartNoAxesCombined, Menu } from 'lucide-react'
 import { useState } from 'react'
@@ -6,8 +7,6 @@ import { useTranslation } from 'react-i18next'
 
 import { ThemeToggle } from '@features/theme-toggle'
 import { LangToggle } from '@features/toggle-language'
-
-import { basePath } from '@shared/config'
 
 export const Sidebar = () => {
   const pathname = useLocation().pathname

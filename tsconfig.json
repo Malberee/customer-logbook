@@ -14,7 +14,8 @@
       "@store": ["./store"],
       "@shared/*": ["./shared/*"],
       "@components": ["./components"],
-      "@utils": ["./utils"]
+      "@utils": ["./utils"],
+      "@constants": ["./constants"]
     }
   }
 }
