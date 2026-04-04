@@ -1,3 +1,4 @@
+import { Button } from '@components'
 import { useLocation, useRouter } from '@tanstack/react-router'
 import { ChevronLeft } from 'lucide-react'
 
@@ -8,7 +9,6 @@ import { useTheme } from '@features/theme-toggle'
 import { ToggleSortBy } from '@features/toggle-sort-by'
 
 import { basePath } from '@shared/config'
-import { Button } from '@shared/ui'
 
 export const Header = () => {
   const pathname = useLocation().pathname

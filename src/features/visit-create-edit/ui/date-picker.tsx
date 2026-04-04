@@ -1,3 +1,10 @@
+import {
+  Button,
+  Calendar,
+  Popover,
+  PopoverContent,
+  PopoverTrigger,
+} from '@components'
 import { format } from 'date-fns'
 import { enGB, uk } from 'date-fns/locale'
 import { CalendarIcon } from 'lucide-react'
@@ -5,13 +12,6 @@ import { type FC } from 'react'
 import { useTranslation } from 'react-i18next'
 
 import { cn } from '@shared/lib'
-import {
-  Button,
-  Calendar,
-  Popover,
-  PopoverContent,
-  PopoverTrigger,
-} from '@shared/ui'
 
 interface DatePickerProps {
   onChange?: (date: Date) => void

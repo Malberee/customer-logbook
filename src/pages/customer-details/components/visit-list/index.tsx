@@ -1,11 +1,10 @@
+import { Accordion, Button, DeleteAlert } from '@components'
 import { Customer, customers } from '@store'
 import { Plus } from 'lucide-react'
 import { FC, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
 import { VisitCreateEdit } from '@features/visit-create-edit'
-
-import { Accordion, Button, DeleteAlert } from '@shared/ui'
 
 import { Visit } from './visit'
 

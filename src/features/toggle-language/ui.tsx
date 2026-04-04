@@ -1,6 +1,5 @@
+import { Button } from '@components'
 import { GB, UA } from 'country-flag-icons/react/3x2'
-
-import { Button } from '@shared/ui'
 
 import { useLanguage } from './model'
 

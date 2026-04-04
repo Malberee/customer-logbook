@@ -1,10 +1,3 @@
-import { Label } from '@radix-ui/react-label'
-import { customers } from '@store'
-import { CreditCard, HandCoins } from 'lucide-react'
-import { type FC } from 'react'
-import { Controller, useForm } from 'react-hook-form'
-import { useTranslation } from 'react-i18next'
-
 import {
   Button,
   Input,
@@ -12,7 +5,13 @@ import {
   TabsList,
   TabsTrigger,
   Textarea,
-} from '@shared/ui'
+} from '@components'
+import { Label } from '@radix-ui/react-label'
+import { customers } from '@store'
+import { CreditCard, HandCoins } from 'lucide-react'
+import { type FC } from 'react'
+import { Controller, useForm } from 'react-hook-form'
+import { useTranslation } from 'react-i18next'
 
 import type { VisitForm } from '../model'
 import { DatePicker } from './date-picker'

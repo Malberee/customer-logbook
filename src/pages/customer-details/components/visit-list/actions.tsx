@@ -1,7 +1,6 @@
+import { Button } from '@components'
 import { Edit, Trash } from 'lucide-react'
 import type { FC } from 'react'
-
-import { Button } from '@shared/ui'
 
 interface ActionsProps {
   onEdit: () => void

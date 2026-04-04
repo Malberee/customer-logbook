@@ -1,10 +1,10 @@
+import { AccordionContent, AccordionItem, AccordionTrigger } from '@components'
 import type { Visit as VisitType } from '@store'
 import { format } from 'date-fns'
 import { CreditCard, HandCoins } from 'lucide-react'
 import { type FC } from 'react'
 
 import { formatCurrency } from '@shared/lib'
-import { AccordionContent, AccordionItem, AccordionTrigger } from '@shared/ui'
 
 import { Actions } from './actions'
 

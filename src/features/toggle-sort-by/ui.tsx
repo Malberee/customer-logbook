@@ -1,7 +1,6 @@
+import { Button } from '@components'
 import { ArrowDownAz, CalendarArrowDown } from 'lucide-react'
 import { observer } from 'mobx-react-lite'
-
-import { Button } from '@shared/ui'
 
 import { useToggleSortBy } from './model'
 

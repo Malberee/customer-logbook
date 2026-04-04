@@ -1,7 +1,6 @@
+import { Button } from '@components'
 import { Link } from '@tanstack/react-router'
 import { useTranslation } from 'react-i18next'
-
-import { Button } from '@shared/ui'
 
 export const NotFound = () => {
   const { t } = useTranslation()

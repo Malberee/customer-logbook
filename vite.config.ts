@@ -19,6 +19,7 @@ export default defineConfig({
       '@features': path.resolve(__dirname, 'src/features'),
       '@store': path.resolve(__dirname, 'src/store'),
       '@shared': path.resolve(__dirname, 'src/shared'),
+      '@components': path.resolve(__dirname, 'src/components'),
     },
   },
 })

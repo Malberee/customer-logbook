@@ -1,10 +1,9 @@
+import { Input } from '@components'
+import { customers } from '@store'
 import { CircleX, Search } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import { customers } from '@store'
 import { useDebounce } from 'use-debounce'
-
-import { Input } from '@shared/ui'
 
 export const SearchBar = () => {
   const [value, setValue] = useState('')

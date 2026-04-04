@@ -1,17 +1,16 @@
-import { useNavigate } from '@tanstack/react-router'
-import { nanoid } from 'nanoid'
-import type { FC } from 'react'
-import type { SubmitHandler } from 'react-hook-form'
-import { useTranslation } from 'react-i18next'
-import { customers } from '@store'
-
 import {
   Dialog,
   DialogContent,
   DialogDescription,
   DialogHeader,
   DialogTitle,
-} from '@shared/ui'
+} from '@components'
+import { customers } from '@store'
+import { useNavigate } from '@tanstack/react-router'
+import { nanoid } from 'nanoid'
+import type { FC } from 'react'
+import type { SubmitHandler } from 'react-hook-form'
+import { useTranslation } from 'react-i18next'
 
 import { type CustomerForm, Form } from './form'
 

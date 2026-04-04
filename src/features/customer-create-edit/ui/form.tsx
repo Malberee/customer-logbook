@@ -1,9 +1,8 @@
+import { Button, Input } from '@components'
 import { Label } from '@radix-ui/react-label'
 import type { FC } from 'react'
 import { useForm } from 'react-hook-form'
 import { useTranslation } from 'react-i18next'
-
-import { Button, Input } from '@shared/ui'
 
 export type CustomerForm = {
   name: string

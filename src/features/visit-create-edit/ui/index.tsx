@@ -1,13 +1,12 @@
-import { type FC } from 'react'
-import { useTranslation } from 'react-i18next'
-
 import {
   Dialog,
   DialogContent,
   DialogDescription,
   DialogHeader,
   DialogTitle,
-} from '@shared/ui'
+} from '@components'
+import { type FC } from 'react'
+import { useTranslation } from 'react-i18next'
 
 import { useForm } from '../model'
 import { Form } from './form'

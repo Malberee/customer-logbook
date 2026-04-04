@@ -12,7 +12,8 @@
       "@widgets/*": ["./widgets/*"],
       "@features/*": ["./features/*"],
       "@store/*": ["./store/*"],
-      "@shared/*": ["./shared/*"]
+      "@shared/*": ["./shared/*"],
+      "@components/*": ["./components/*"]
     }
   }
 }

@@ -1,6 +1,5 @@
+import { Button } from '@components'
 import { Moon, Sun } from 'lucide-react'
-
-import { Button } from '@shared/ui'
 
 import { useTheme } from './model'
 
