@@ -13,7 +13,7 @@ import { Edit, MoreVertical, Trash } from 'lucide-react'
 import { FC, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
-import { CustomerCreateEdit } from '@features/customer-create-edit'
+import { CustomerCreateEdit } from '@components'
 
 interface ActionProps {
   customerId: Customer['id']

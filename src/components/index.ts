@@ -1,3 +1,4 @@
+// shadcn components
 export * from './button'
 export * from './input'
 export * from './dashed-button'
@@ -13,3 +14,6 @@ export * from './delete-alert'
 export * from './tabs'
 export * from './sheet'
 export * from './chart'
+
+// Project components
+export * from './customer-form'
