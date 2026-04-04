@@ -1,6 +1,5 @@
+import { cn } from '@utils'
 import type { ButtonHTMLAttributes, FC } from 'react'
-
-import { cn } from '@shared/lib'
 
 export const DashedButton: FC<ButtonHTMLAttributes<HTMLButtonElement>> = ({
   children,

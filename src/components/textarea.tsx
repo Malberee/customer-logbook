@@ -1,6 +1,5 @@
+import { cn } from '@utils'
 import * as React from 'react'
-
-import { cn } from '@shared/lib'
 
 const Textarea = React.forwardRef<
   HTMLTextAreaElement,

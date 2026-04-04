@@ -1,9 +1,8 @@
 'use client'
 
 import * as TabsPrimitive from '@radix-ui/react-tabs'
+import { cn } from '@utils'
 import * as React from 'react'
-
-import { cn } from '@shared/lib'
 
 const Tabs = TabsPrimitive.Root
 

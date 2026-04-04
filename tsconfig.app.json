@@ -9,7 +9,8 @@
       "@features/*": ["./features/*"],
       "@store": ["./store"],
       "@shared/*": ["./shared/*"],
-      "@components": ["./components"]
+      "@components": ["./components"],
+      "@utils": ["./utils"]
     },
 
     "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.app.tsbuildinfo",

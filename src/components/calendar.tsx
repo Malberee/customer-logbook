@@ -1,12 +1,11 @@
 'use client'
 
 import { buttonVariants } from '@components/button'
+import { cn } from '@utils/tailwind-merge'
 import { uk } from 'date-fns/locale'
 import { ChevronLeft, ChevronRight } from 'lucide-react'
 import * as React from 'react'
 import { DayPicker } from 'react-day-picker'
-
-import { cn } from '@shared/lib/tailwind-merge'
 
 export type CalendarProps = React.ComponentProps<typeof DayPicker>
 
