@@ -2,8 +2,7 @@ import { ChartConfig, ChartContainer } from '@components'
 import { observer } from 'mobx-react-lite'
 import { useTranslation } from 'react-i18next'
 import { Bar, BarChart, CartesianGrid, LabelList, XAxis } from 'recharts'
-
-import { useStats } from '@shared/model'
+import { useStats } from '../hooks'
 
 const chartConfig = {
   visits: {
