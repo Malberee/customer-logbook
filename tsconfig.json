@@ -11,9 +11,9 @@
       "@pages/*": ["./pages/*"],
       "@widgets/*": ["./widgets/*"],
       "@features/*": ["./features/*"],
-      "@store/*": ["./store/*"],
+      "@store": ["./store"],
       "@shared/*": ["./shared/*"],
-      "@components/*": ["./components/*"]
+      "@components": ["./components"]
     }
   }
 }
